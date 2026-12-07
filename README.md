@@ -2,6 +2,10 @@
 
 # Laravel Rust GitHub Stats
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-github-stats?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-github-stats/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-github-stats/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-github-stats/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-github-stats?style=flat-square)](LICENSE.md)
+
 Self-hosted GitHub stat cards for [Laravel for Rust](https://laravel.com/rust): profile stats, top languages, contribution streak, trophies and a block-based metrics card, rendered as themed SVG from the GitHub GraphQL API and cached. Embed them in a profile README without depending on a public card service. Built on the framework's HTTP client and cache — `laravel::http::client::fake()` works in your tests.
 
 Rust port of [jeffersongoncalves/laravel-github-stats](https://github.com/jeffersongoncalves/laravel-github-stats).
