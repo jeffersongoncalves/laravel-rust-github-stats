@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-github-stats](https://github.com/jeffer
 
 ```toml
 [dependencies]
-laravel-rust-github-stats = { git = "https://github.com/jeffersongoncalves/laravel-rust-github-stats" }
+laravel-rust-github-stats = "0.1"
 ```
 
 ```rust
