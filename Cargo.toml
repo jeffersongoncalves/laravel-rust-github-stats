@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-github-stats"
+name = "jeffersongoncalves-laravel-rust-github-stats"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Self-hosted GitHub stat cards for Laravel for Rust: stats, top la
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-github-stats"
 keywords = ["laravel", "github", "stats", "svg", "readme"]
+
+[lib]
+name = "laravel_rust_github_stats"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
